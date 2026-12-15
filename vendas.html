@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Vendas</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            margin: 0;
+            padding: 30px 15px;
+            color: #243247;
+        }
+        .container {
+            max-width: 560px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px #00000015;
+        }
+        h1 { color: #0f766e; margin-top: 0; }
+        p { color: #526174; }
+        label {
+            display: block;
+            font-weight: bold;
+            margin: 16px 0 6px;
+        }
+        input, select {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font: inherit;
+        }
+        .botoes { display: flex; gap: 10px; margin-top: 24px; }
+        button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .registrar { background: #0f766e; }
+        .limpar { background: #64748b; }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>Registro de Vendas</h1>
+        <p>Informe os dados da venda.</p>
+
+        <form>
+            <label for="cliente">Nome do cliente</label>
+            <input type="text" id="cliente" name="cliente" required>
+
+            <label for="produto">Produto</label>
+            <select id="produto" name="produto" required>
+                <option value="">Selecione</option>
+                <option>Teclado</option>
+                <option>Mouse</option>
+                <option>Monitor</option>
+                <option>Headset</option>
+            </select>
+
+            <label for="quantidade">Quantidade</label>
+            <input type="number" id="quantidade" name="quantidade" min="1" required>
+
+            <label for="valor">Valor unitário (R$)</label>
+            <input type="number" id="valor" name="valor" min="0.01" step="0.01" required>
+
+            <label for="pagamento">Forma de pagamento</label>
+            <select id="pagamento" name="pagamento" required>
+                <option value="">Selecione</option>
+                <option>Pix</option>
+                <option>Dinheiro</option>
+                <option>Cartão de crédito</option>
+                <option>Cartão de débito</option>
+            </select>
+
+            <div class="botoes">
+                <button type="submit" class="registrar">Registrar venda</button>
+                <button type="button" class="limpar">Limpar</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
