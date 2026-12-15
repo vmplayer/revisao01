@@ -1,0 +1,18 @@
+# Configurações locais do editor
+.vscode/
+.idea/
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Dependências e configurações privadas
+node_modules/
+.env
+
+# Atividade que eu copiei para a máquina (fica mais fácil para resolver a atividade assim)
+atividade.md
