@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Produtos</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            margin: 0;
+            padding: 30px 15px;
+            color: #243247;
+        }
+        .container {
+            max-width: 560px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px #00000015;
+        }
+        h1 { color: #1e40af; margin-top: 0; }
+        p { color: #526174; }
+        label {
+            display: block;
+            font-weight: bold;
+            margin: 16px 0 6px;
+        }
+        input, select {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font: inherit;
+        }
+        .botoes { display: flex; gap: 10px; margin-top: 24px; }
+        button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .cadastrar { background: #15803d; }
+        .limpar { background: #64748b; }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>Cadastro de Produtos</h1>
+        <p>Preencha os dados do produto.</p>
+
+        <form>
+            <label for="codigo">Código do produto</label>
+            <input type="text" id="codigo" name="codigo" required>
+
+            <label for="descricao">Descrição</label>
+            <input type="text" id="descricao" name="descricao" required>
+
+            <label for="categoria">Categoria</label>
+            <select id="categoria" name="categoria" required>
+                <option value="">Selecione</option>
+                <option>Informática</option>
+                <option>Eletrônicos</option>
+                <option>Acessórios</option>
+                <option>Outros</option>
+            </select>
+
+            <label for="estoque">Quantidade em estoque</label>
+            <input type="number" id="estoque" name="estoque" min="0" required>
+
+            <label for="preco">Preço de venda (R$)</label>
+            <input type="number" id="preco" name="preco" min="0.01" step="0.01" required>
+
+            <div class="botoes">
+                <button type="submit" class="cadastrar">Cadastrar</button>
+                <button type="reset" class="limpar">Limpar</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
